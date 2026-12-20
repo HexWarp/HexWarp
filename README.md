@@ -1,12 +1,12 @@
-<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/header.svg" width="100%" alt="Terminal Boot">
+<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/banners/header.svg" width="100%" alt="Terminal Boot">
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/about.svg" width="100%" alt="Terminal Cat">
+<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/banners/about.svg" width="100%" alt="Terminal Cat">
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/skills.svg" width="100%" alt="Terminal Skills">
+<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/banners/skills.svg" width="100%" alt="Terminal Skills">
 
 <br/>
 
@@ -14,4 +14,4 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/footer.svg" width="100%" alt="Terminal Logout">
+<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/banners/footer.svg" width="100%" alt="Terminal Logout">
