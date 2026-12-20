@@ -1,46 +1,17 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=HexWarp.HexWarp" />
-
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+HexWarp!;" />
-</h1>
-
-<h3 align="center">I am a self-taught junior security researcher focusing on network analysis, scripting automation, and low-level development 🇨🇦</h3>
+<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/header.svg" width="100%" alt="Terminal Boot">
 
 <br/>
 
-<div align="center">
- 
- 🌱 I’m currently learning **Exploitation Development**
-
-⚡ Fun fact **I love gaming**
-
- </div>
- 
-<div align="center"> 
-  
-</div>
-
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=vscode,github,git" />
-    <img src="https://skillicons.dev/icons?i=python,go,c" /><br>
-</div>
-
-<br/>
-<hr/>
-
-  <br/><br/><br/>
-</div>
-
-<hr/>
-
-<br/><br/>
-
-<hr/>
+<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/about.svg" width="100%" alt="Terminal Cat">
 
 <br/>
 
+<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/skills.svg" width="100%" alt="Terminal Skills">
+
 <br/>
+
+<img src="https://ryme.md/api/render/terminal-github-stats?u=HexWarp&bg=0a0a0b&fg=e7e7ea&accent=4ade80&muted=5a5a64" width="100%" alt="Terminal GitHub">
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/HexWarp/HexWarp/main/footer.svg" width="100%" alt="Terminal Logout">
