@@ -1,19 +1,52 @@
-<h1 align="center">Hi 👋, I'm HexWarp</h1>
-<h3 align="center">I am a self-taught junior security researcher focusing on network analysis, scripting automation, and low-level development</h3>
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=salesp07.salesp07" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hexwarp&label=Profile%20views&color=0e75b6&style=flat" alt="hexwarp" /> </p>
+<h1 align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+HexWarp!;" />
+</h1>
 
-- ⚡ Fun fact **I love Gaming**
+<h3 align="center">I am a self-taught junior security researcher focusing on network analysis, scripting automation, and low-level development 🇨🇦</h3>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+<br/>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<div align="center">
+ 
+ 🌱 I’m currently learning **Exploitation Development**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hexwarp&show_icons=true&locale=en&layout=compact" alt="hexwarp" /></p>
+⚡ Fun fact **I love gaming**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hexwarp&show_icons=true&locale=en" alt="hexwarp" /></p>
+ </div>
+ 
+<div align="center"> 
+  <a href="https://HexWarp.github.io" target="_blank">
+     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
+  </a>
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hexwarp&" alt="hexwarp" /></p>
+ <hr/>
+ 
+<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
+<br/>
+<div align="center">
+    <img src="https://skillicons.dev/icons?i=vscode,github,git,r" />
+    <img src="https://skillicons.dev/icons?i=python,go,c" /><br>
+</div>
+
+<br/>
+<hr/>
+
+  <br/><br/><br/>
+</div>
+
+<hr/>
+
+<br/><br/>
+
+<hr/>
+
+<br/>
+
+<div align="center">
+<a href='https://ko-fi.com/V7V4RAK9C' target='_blank'><img height='64' style='border:0px;height:64px;' src='https://storage.ko-fi.com/cdn/kofi1.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+</div>
+
+<br/>
