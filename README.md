@@ -1,12 +1,9 @@
-## Hi there, I'm HexWarp
+<h1 align="center">Hi 👋, I'm HexWarp</h1>
+<h3 align="center">I am a self-taught junior security researcher focusing on network analysis, scripting automation, and low-level development</h3>
 
-# Hi there, I'm HexWarp 👋
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+</p>
 
-I am a self-taught junior security researcher focusing on network analysis, scripting automation, and low-level development.
-
-## 💻 Tech Stack & Tooling
-* **Languages:** Python (Socket programming) and Bash.
-* **Tooling:** Intercepting traffic with Caido and native Windows/Linux environments.
-
----
-*Disclaimer: All tools and repositories hosted on this profile are created strictly for educational research, defensive analysis, and authorized security testing purposes.*
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
